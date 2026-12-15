@@ -6,8 +6,8 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: /home/francky/gitops-repo
-    targetRevision: HEAD
+    repoURL: https://github.com/silaselaf/gitops-repo.git
+    targetRevision: master
     path: manifests
   destination:
     server: https://kubernetes.default.svc
